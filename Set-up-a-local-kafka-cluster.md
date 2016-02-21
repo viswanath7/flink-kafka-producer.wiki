@@ -1,3 +1,5 @@
+To have a basic understanding of kafka, kindly refer to my slides in [slideshare](http://www.slideshare.net/viswanath7/apache-kafka-57130330). That should provide you the necessary background information.
+
 ## Kafka installation
 
 Download kafka from its official website. 
@@ -18,6 +20,13 @@ The latest version of kafka was 0.9.0.0 at the time of writing so I've extracted
 
 `cd tools/kafka_2.11-0.9.0.0/`
 `./bin/kafka-topics.sh --create --topic demo --zookeeper localhost:2181 --partitions 1 --replication-factor 1`
+
+***
+
+Start a bundled console consumer and producer to verify the correctness of your set-up. 
+
+***
+
 
 * Consume from the topic using console consumer
 
