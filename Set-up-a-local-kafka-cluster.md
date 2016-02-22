@@ -8,10 +8,8 @@ The latest version of kafka was 0.9.0.0 at the time of writing so I've extracted
 ## Cluster, broker and producer set-up
 * Start bundled zookeeper server by pointing to its configuration file.
 
-```
-cd tools/kafka_2.11-0.9.0.0/
-
-./bin/zookeeper-server-start.sh config/zookeeper.properties```
+`cd tools/kafka_2.11-0.9.0.0/`
+`./bin/zookeeper-server-start.sh config/zookeeper.properties`
 
 * Start default kafka broker. Broker would connect to zookeeper and that'd be evident in log file entries
 
